@@ -23,7 +23,7 @@
     "dependencies": {
         "@opennextjs/cloudflare": "^1.19.1",
         "drizzle-orm": "^0.45.2",
-        "next": "16.2.3",
+        "next": "16.4.5",
         "react": "19.1.5",
         "react-dom": "19.1.5",
         "zod": "^4.4.3"
